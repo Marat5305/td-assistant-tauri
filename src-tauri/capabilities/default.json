@@ -1,0 +1,27 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capability for the main window",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default",
+    "opener:default",
+    "audio-recorder:default",
+    {
+        "identifier": "fs:allow-write-text-file",
+        "allow": [{ "path": "**" }]
+    
+    },
+    "fs:allow-download-write",
+    {
+        "identifier": "fs:allow-copy-file",
+        "allow": [{ "path": "**" }]
+    },
+    {
+      "identifier": "fs:allow-read-file",
+      "allow": [{ "path": "**" }]
+    }
+  ]
+}
